@@ -27,9 +27,6 @@ requirements:
 
     - multipart
 
-    - python <3.8
-    - multipart ==1.0.0
-
 test:
   imports:
     - ipserver
