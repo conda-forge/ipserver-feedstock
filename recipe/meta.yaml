@@ -1,5 +1,5 @@
 {% set name = "ipserver" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 {% set python_min = "3.8" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ipserver-{{ version }}.tar.gz
-  sha256: d140c6f4e991f18822d733d36765391fe02b7f59774221082f69613fb49549ab
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ipserver-{{ version }}.tar.gz
+  sha256: 7c13532fd49c5a6980c6584f2ef84a32382144a33fa383d328c077d66bb6fd7f
 
 build:
   number: 0
